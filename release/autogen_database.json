@@ -5303,6 +5303,22 @@
       "userName": "ITsMagic-Software"
     },
     {
+      "titleB64": "bWFnZXRvd2Vy",
+      "descriptionB64": "VW1hIHRvcnJlIDNEIGRlIG1hZ28gc2ltcGxlcywgVEVTVEUgREEgTE9KQQ==",
+      "tags": "mage,mago,torre,tower,casual,lowpoly,medieval,mana,magia",
+      "version": 1,
+      "appMajorVersion": 2,
+      "repositoryURL": "https://github.com/V1niciosLins/magetowerv2",
+      "isTemplate": false,
+      "date": "01/12/2026",
+      "thumbnail": "https://raw.githubusercontent.com/ITsMagic-Software/Packages-Manifest/refs/heads/main/packages/V1niciosLins/magetower/capa.png",
+      "images": [
+        "https://raw.githubusercontent.com/ITsMagic-Software/Packages-Manifest/refs/heads/main/packages/V1niciosLins/magetower/img1.jpg"
+      ],
+      "id": "5a78a377-a030-4f80-a70e-cd8843ddaf9b",
+      "userName": "V1niciosLins"
+    },
+    {
       "titleB64": "Q2xvdGggU2ltdWxhdGlvbiBTeXN0ZW0gZm9yIElUc01hZ2ljIEVuZ2luZQ==",
       "descriptionB64": "U2ltcGxlIGNsb3RoIHNpbXVsYXRpb24gc3lzdGVtIGZvciBJVHNNYWdpYyBFbmdpbmUuIEluY2x1ZGVzIGJhc2ljIGNvbGxpc2lvbiBzdXBwb3J0LCBtdWx0aXBsZSBjb25maWd1cmF0aW9uIG9wdGlvbnMsIGFuZCBhbiBlZGl0b3Igc2V0dXAuIENvbWVzIHdpdGggYSBjb21wbGV0ZSBIT1dfVE9fVVNFIGd1aWRlLg==",
       "tags": "cloth,mesh,physics",
