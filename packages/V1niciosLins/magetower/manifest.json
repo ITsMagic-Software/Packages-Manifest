@@ -1,0 +1,14 @@
+{
+    "titleB64": "bWFnZXRvd2Vy",
+    "descriptionB64": "VW1hIHRvcnJlIDNEIGRlIG1hZ28gc2ltcGxlcywgVEVTVEUgREEgTE9KQQ==",
+    "tags": "mage,mago,torre,tower,casual,lowpoly,medieval,mana,magia",
+    "version": 1,
+    "appMajorVersion": 2,
+    "repositoryURL": "https://github.com/V1niciosLins/magetowerv2",
+    "isTemplate": false,
+    "date": "01/12/2026",
+    "thumbnail": "capa.png",
+    "images": [
+        "img1.jpg",
+    ]
+}
