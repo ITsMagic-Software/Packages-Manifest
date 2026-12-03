@@ -5303,19 +5303,19 @@
       "userName": "ITsMagic-Software"
     },
     {
-      "titleB64": "bWFnZXRvd2Vy",
-      "descriptionB64": "VW1hIHRvcnJlIDNEIGRlIG1hZ28gc2ltcGxlcywgVEVTVEUgREEgTE9KQQ==",
-      "tags": "mage,mago,torre,tower,casual,lowpoly,medieval,mana,magia",
+      "titleB64": "VG9ycmUgZGUgYXJxdWVhcmlhIHNpbXBsZXM=",
+      "descriptionB64": "VG9ycmUgZGUgYXJxdWVhcmlhIHNpbXBsZXMgZW0gM0Q=",
+      "tags": "torre,arqueiro",
       "version": 1,
       "appMajorVersion": 2,
-      "repositoryURL": "https://github.com/V1niciosLins/magetowerv2",
+      "repositoryURL": "https://github.com/V1niciosLins/ArcherTower",
       "isTemplate": false,
-      "date": "01/12/2026",
-      "thumbnail": "https://raw.githubusercontent.com/ITsMagic-Software/Packages-Manifest/refs/heads/main/packages/V1niciosLins/magetower/capa.png",
+      "date": "02/12/2026",
+      "thumbnail": "https://raw.githubusercontent.com/ITsMagic-Software/Packages-Manifest/refs/heads/main/packages/V1niciosLins/archertower/Tutorial.png",
       "images": [
-        "https://raw.githubusercontent.com/ITsMagic-Software/Packages-Manifest/refs/heads/main/packages/V1niciosLins/magetower/img1.jpg"
+        "https://raw.githubusercontent.com/ITsMagic-Software/Packages-Manifest/refs/heads/main/packages/V1niciosLins/archertower/ArcherTower.png"
       ],
-      "id": "5a78a377-a030-4f80-a70e-cd8843ddaf9b",
+      "id": "d21d3dc2-7970-490c-b21c-d96bebbc1d03",
       "userName": "V1niciosLins"
     },
     {
