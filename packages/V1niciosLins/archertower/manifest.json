@@ -1,0 +1,14 @@
+{
+    "titleB64": "VG9ycmUgZGUgYXJxdWVhcmlhIHNpbXBsZXM=",
+    "descriptionB64": "VG9ycmUgZGUgYXJxdWVhcmlhIHNpbXBsZXMgZW0gM0Q=",
+    "tags": "torre,arqueiro",
+    "version": 1,
+    "appMajorVersion": 2,
+    "repositoryURL": "https://github.com/V1niciosLins/ArcherTower",
+    "isTemplate": false,
+    "date": "02/12/2026",
+    "thumbnail": "Tutorial.png",
+    "images": [
+        "ArcherTower.png"
+    ]
+}
